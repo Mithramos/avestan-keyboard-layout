@@ -1,0 +1,25 @@
+# MSKLC Build Artifacts
+*.log
+*.tmp
+*.bak
+obj/
+bin/
+
+# Windows Installer Generator Outputs
+*.msi
+*.cab
+*.msm
+*.msi.log
+
+# Temporary/Cache Files
+*.suo
+*.user
+Thumbs.db
+Desktop.ini
+
+# OS Specific
+.DS_Store
+
+# (Optional) If you are using a specific IDE like VS Code or Visual Studio
+.vscode/
+.vs/
